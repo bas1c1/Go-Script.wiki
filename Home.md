@@ -1,1 +1,1 @@
-<h1> Welcome to the Onion programming language wiki! </h1>
+<h1> Добро пожаловать на документацию по языку программирования Onion </h1>
