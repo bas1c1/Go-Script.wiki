@@ -8,4 +8,4 @@ delete(fileName) - удаляет файл
 
 append_text(fileName, value) - добавляет текст в файл
 
-open(fileName) - запускает процесс
+open(fileName) - запускает выбранный вами процесс
