@@ -14,6 +14,8 @@ to_int(value) - переводит первый аргумент в число
 
 to_string(value) - переводит первый аргумент в строку
 
+to_bool(value) - переводит первый аргумент в True/False
+
 as_var(string) - переводит строку в переменную
 
 new_stack(value, value, value) - создаёт стек
