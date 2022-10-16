@@ -63,3 +63,24 @@ foreach "string" to "j" {
 //Output: s_t_r_i_n_g_
 
 ```
+
+enum - пользовательский тип данных, который представляет собой набор именованных целочисленных констант. Синтаксис enum:
+
+```
+use "std"
+
+enum ok {
+	HELLO,
+	WORLD
+}
+
+test = new_stack(ok : HELLO)
+
+hello = ok : HELLO
+
+if (get_by_index("test", 0) == hello) {
+	print("Hello, world!")
+}
+//На выход мы получаем "Hello, world!"
+stop()
+```
