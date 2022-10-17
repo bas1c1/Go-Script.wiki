@@ -69,18 +69,33 @@ enum - пользовательский тип данных, который пр
 ```
 use "std"
 
-enum ok {
-	HELLO,
-	WORLD
+enum TokenType {
+	STRING,
+	NUMBER
 }
 
-test = new_stack(ok : HELLO)
+tokens = new_arr(
+	TokenType:STRING,
+	TokenType:NUMBER
+)
 
-hello = ok : HELLO
-
-if (get_by_index("test", 0) == hello) {
-	print("Hello, world!")
+foreach tokens to "token" {
+	if (token == TokenType:STRING) {
+		sout "STRING\n"
+	}
+	else if (token == TokenType:NUMBER) {
+		sout "NUMBER\n"
+	}
+	else {
+		throw_new_exception("Invalid TokenType")
+	}
 }
-//На выход мы получаем "Hello, world!"
+
+//На выход мы получаем:
+/*
+STRING
+NUMBER
+*/
+
 stop()
 ```
