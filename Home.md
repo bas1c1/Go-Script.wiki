@@ -1,1 +1,25 @@
-<h1> Добро пожаловать на документацию по языку программирования Onion </h1>
+# Добро пожаловать на документацию по языку программирования Onion
+
+### Разделы
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-do-while,-enum"> if, else, while, for, foreach, do while, enum </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Консольный-ввод-вывод"> Консольный ввод вывод </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Переменные"> Переменные </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Массивы"> Массивы </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Пользовательские-функции"> Пользовательские функции </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Стандартные-функции"> Стандартные функции </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Библиотека-%22cs%22-(Работа-с-DLL-написанные-на-C%23-и-JavaScript)"> Библиотека "cs" (Работа с DLL написанные на C# и JavaScript) </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Библиотека-%22files%22"> Библиотека "files" </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Библиотека-%22net%22"> Библиотека "net" </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Библиотека-%22std%22-(работа-с-массивами-и-т.д.)"> Библиотека "std" (работа с массивами и т.д.) </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Библиотека-%22winapi%22"> Библиотека "winapi" </a>
