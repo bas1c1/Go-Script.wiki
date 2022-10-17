@@ -20,7 +20,7 @@ public class eng {
 
 ```
 use "std"
-use "cs"
+use "cs" /* Библиотека для использования DLL */
 
 stack = new_stack()
 
