@@ -2,11 +2,13 @@
 
 ### Разделы
 
-- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-do-while,-enum"> if, else, while, for, foreach, do while, enum </a>
-
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Консольный-ввод-вывод"> Консольный ввод вывод </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Переменные"> Переменные </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Унарные-и-совмещённые-операторы"> Унарные и совмещённые операторы </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-do-while,-enum"> if, else, while, for, foreach, do while, enum </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Массивы"> Массивы </a>
 
