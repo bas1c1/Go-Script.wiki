@@ -1,6 +1,6 @@
 # Добро пожаловать на документацию по языку программирования Onion
 
-### Разделы
+Разделы
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-do-while,-enum"> if, else, while, for, foreach, do while, enum </a>
 
