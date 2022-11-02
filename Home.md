@@ -8,7 +8,7 @@
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Унарные-и-совмещённые-операторы"> Унарные и совмещённые операторы </a>
 
-- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-do-while,-enum"> if, else, while, for, foreach, do while, enum </a>
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-do-while,-enum"> if, else, while, for, etc. </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Массивы"> Массивы </a>
 
@@ -17,6 +17,8 @@
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Стандартные-функции"> Стандартные функции </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Библиотека-%22cs%22-(Работа-с-DLL-написанные-на-C%23-и-JavaScript)"> Библиотека "cs" (Работа с DLL написанные на C# и JavaScript) </a>
+
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-%22threading%22"> Библиотека "threading" </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Библиотека-%22files%22"> Библиотека "files" </a>
 
