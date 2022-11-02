@@ -80,9 +80,9 @@ use "std"
 
 b = 5
 try {
-	to_string() //Ошибка в вызове функции
+    to_string() //Ошибка в вызове функции
 } catch {
-	print(to_string(b))
+    print(to_string(b))
 }
 //На выход мы получим 5
 stop()
