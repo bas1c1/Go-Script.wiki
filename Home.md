@@ -8,7 +8,7 @@
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Унарные-и-совмещённые-операторы"> Унарные и совмещённые операторы </a>
 
-- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-do-while,-enum"> if, else, while, for, etc. </a>
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-etc."> if, else, while, for, etc. </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Массивы"> Массивы </a>
 
