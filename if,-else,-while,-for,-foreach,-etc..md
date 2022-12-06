@@ -143,39 +143,3 @@ switch 22 {
 }
 //На выход мы получим "123"
 ```
-
-enum - пользовательский тип данных, который представляет собой набор именованных целочисленных констант. Синтаксис enum:
-
-```py
-use "std"
-
-enum TokenType {
-	STRING,
-	NUMBER
-}
-
-tokens = new_arr(
-	TokenType:STRING,
-	TokenType:NUMBER
-)
-
-foreach tokens to "token" {
-	if (token == TokenType:STRING) {
-		sout "STRING\n"
-	}
-	else if (token == TokenType:NUMBER) {
-		sout "NUMBER\n"
-	}
-	else {
-		throw_new_exception("Invalid TokenType")
-	}
-}
-
-//На выход мы получаем:
-/*
-STRING
-NUMBER
-*/
-
-stop()
-```
