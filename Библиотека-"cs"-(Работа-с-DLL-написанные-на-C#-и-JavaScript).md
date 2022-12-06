@@ -14,7 +14,7 @@ ez_exec_cs_method(string, string, string, stack) - получает на вхо�
 
 Код на C#:
 
-```
+```cs
 //first.dll
 using System;
 
@@ -28,7 +28,7 @@ public class eng {
 
 Код на Onion:
 
-```
+```py
 use "std"
 use "cs" /* Библиотека для использования DLL */
 
