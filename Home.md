@@ -10,6 +10,8 @@
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-etc."> if, else, while, for, etc. </a>
 
+- <a href = "https://github.com/bas1c1/Onion/wiki/%22%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B%22-%D0%B2-Onion"> "Структуры" в Onion </a>
+
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Массивы"> Массивы </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Пользовательские-функции"> Пользовательские функции </a>
