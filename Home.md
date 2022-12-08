@@ -6,7 +6,7 @@
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Переменные"> Переменные </a>
 
-- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Унарные-и-совмещённые-операторы"> Унарные и совмещённые операторы </a>
+- <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/Унарные-и-совмещённые-операторы"> Унарные, совмещённые и логические операторы </a>
 
 - <a href = "https://github.com/bas1c1/OnionProgrammingLanguage/wiki/if,-else,-while,-for,-foreach,-etc."> if, else, while, for, etc. </a>
 
