@@ -4,11 +4,11 @@
 
 exec_cs_method(cs_class, cs_class_inst, string, stack) - вызывает C# функцию
 
-import_cs_class(string, string) - получает на вход имя класса и имя пространства имён, возвращает C# класс
+import_cs_class(string, string) - получает на вход название DLL и имя класса, возвращает C# класс
 
-get_cs_class_inst(string, string) - получает на вход имя класса и имя пространства имён, возвращает экземпляр C# класса
+get_cs_class_inst(string, string) - получает на вход название DLL и имя класса, возвращает экземпляр C# класса
 
-ez_exec_cs_method(string, string, string, stack) - получает на вход имя класса, имя пространства имён, имя функции и стэк аргументов, возвращает результат выполнения функции
+ez_exec_cs_method(string, string, string, stack) - получает на вход название DLL, имя класса, имя функции и стэк аргументов, возвращает результат выполнения функции
 
 Пример:
 
